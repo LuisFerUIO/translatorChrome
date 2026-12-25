@@ -3,6 +3,9 @@
 // @namespace    https://LuisFerSuarez.com/
 // @version      2.1.0
 // @description  Traduce captions dinámicos con overlay arrastrable y posición persistente
+// @author       LuisFerSuarez.com
+// @copyright    2026, LuisFerSuarez.com (https://LuisFerSuarez.com/)
+// @license      All Rights Reserved (Solo uso permitido; ver archivo LICENSE)
 // @match        *://*/*
 // @grant        GM_xmlhttpRequest
 // @connect      translate.googleapis.com
